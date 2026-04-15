@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Панель методов</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="shell-header">
+        <span class="shell-title">Панель методов</span>
+      </header>
+
+      <div class="layout">
+        <div class="col-left">
+          <label class="field">
+            <span>idInstance</span>
+            <input
+              id="idInstance"
+              type="text"
+              autocomplete="off"
+              placeholder="idInstance"
+            />
+          </label>
+          <label class="field">
+            <span>ApiTokenInstance</span>
+            <input
+              id="apiTokenInstance"
+              type="password"
+              autocomplete="off"
+              placeholder="ApiTokenInstance"
+            />
+          </label>
+
+          <button type="button" class="api-btn" id="btnGetSettings">
+            getSettings
+          </button>
+          <button type="button" class="api-btn" id="btnGetState">
+            getStateInstance
+          </button>
+
+          <div class="block">
+            <label class="field">
+              <span>Номер телефона</span>
+              <input
+                id="phoneMessage"
+                type="text"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="77771234567"
+              />
+            </label>
+            <label class="field">
+              <span>Сообщение</span>
+              <textarea
+                id="message"
+                class="input-textarea"
+                rows="5"
+                spellcheck="false"
+                placeholder="Hello World!"
+              ></textarea>
+            </label>
+            <button type="button" class="api-btn" id="btnSendMessage">
+              sendMessage
+            </button>
+          </div>
+
+          <div class="block">
+            <label class="field">
+              <span>Номер телефона</span>
+              <input
+                id="phoneFile"
+                type="text"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="77771234567"
+              />
+            </label>
+            <label class="field">
+              <span>URL файла</span>
+              <input
+                id="urlFile"
+                type="url"
+                autocomplete="off"
+                placeholder="https://my.site.com/img/horse.png"
+              />
+            </label>
+            <button type="button" class="api-btn" id="btnSendFile">
+              sendFileByUrl
+            </button>
+          </div>
+        </div>
+
+        <aside class="col-right">
+          <h2 class="response-heading">Ответ:</h2>
+          <textarea
+            id="response"
+            readonly
+            spellcheck="false"
+            class="response-area"
+            placeholder=""
+          ></textarea>
+        </aside>
+      </div>
+    </div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

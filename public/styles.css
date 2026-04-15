@@ -1,0 +1,158 @@
+:root {
+  --wire-border: #1a1a1a;
+  --btn-bg: #1b8f4a;
+  --btn-bg-hover: #157a3f;
+  --btn-text: #fff;
+  --bg: #fff;
+  --input-bg: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #e8e8e8;
+  color: #1a1a1a;
+  line-height: 1.4;
+}
+
+.shell {
+  max-width: 920px;
+  margin: 1rem auto;
+  padding: 0.75rem 1rem 1rem;
+  background: var(--bg);
+  border: 2px solid var(--wire-border);
+  min-height: calc(100vh - 2rem);
+  display: flex;
+  flex-direction: column;
+}
+
+.shell-header {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--wire-border);
+  margin-bottom: 1rem;
+}
+
+.shell-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  flex: 1;
+  align-items: stretch;
+  min-height: 0;
+}
+
+.col-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.col-left .block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-top: 0.65rem;
+  margin-top: 0.5rem;
+  border-top: 1px dashed #bbb;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+}
+
+.field span {
+  font-weight: 500;
+}
+
+input,
+.input-textarea,
+.response-area {
+  padding: 0.45rem 0.5rem;
+  border: 1px solid var(--wire-border);
+  border-radius: 2px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background: var(--input-bg);
+  width: 100%;
+}
+
+.input-textarea {
+  resize: vertical;
+  min-height: 5.5rem;
+}
+
+.api-btn {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  margin-top: 0.15rem;
+  border: 1px solid #146c38;
+  border-radius: 2px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.api-btn:hover {
+  background: var(--btn-bg-hover);
+  border-color: #125830;
+}
+
+.api-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.col-right {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+  min-height: 320px;
+}
+
+.response-heading {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.response-area {
+  flex: 1;
+  min-height: 280px;
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.8rem;
+  background: #fafafa;
+  resize: none;
+}
+
+@media (max-width: 720px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .col-right {
+    min-height: 220px;
+    border-top: 1px solid var(--wire-border);
+    padding-top: 1rem;
+  }
+
+  .response-area {
+    min-height: 200px;
+  }
+
+}

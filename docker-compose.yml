@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - GREEN_API_BASE_URL=https://api.green-api.com
+    restart: unless-stopped
